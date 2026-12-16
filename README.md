@@ -4,6 +4,8 @@ Generic plugins for [Home Hub](https://github.com/slaader/homehub-core), with no
 
 ## Included
 
+- **Gaming plans** (`gaming`): a read-only plan library for a signed-in household, with stages, item details, point maps and downloadable files. [Create a plan](plugins/gaming/README.md).
+
 - **UniFi Network** (`unifi`): pulls network clients and hardware through the gateway API. Nothing is installed on the router. See [setup and credential handling](plugins/unifi/README.md).
 
 - **macOS runtimes** (`macos-runtimes`): local model runtimes, request history and bridge controls. See [setup](plugins/macos-runtimes/README.md).

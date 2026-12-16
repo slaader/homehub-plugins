@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "default_budget_seconds": 120,
+  "windows": {
+    "full": {
+      "category": "full",
+      "scope": "All plugin suites and the source scan on the current linked core (1.8.2).",
+      "commands": [
+        "npm test"
+      ],
+      "budget_seconds": 120,
+      "budget_approval": null,
+      "last_run": {
+        "duration_seconds": 1.716,
+        "finished_at": "2026-12-16T22:12:52Z",
+        "result": "passed"
+      }
+    },
+    "floor": {
+      "category": "full",
+      "scope": "All plugin suites and the source scan with the minimum compatible core (1.0.0).",
+      "commands": [
+        "npm test"
+      ],
+      "budget_seconds": 120,
+      "budget_approval": null,
+      "last_run": {
+        "duration_seconds": 1.699,
+        "finished_at": "2026-12-16T22:12:54Z",
+        "result": "passed"
+      }
+    },
+    "gaming": {
+      "category": "focused",
+      "scope": "Plan schema, file integrity, authentication and live catalog reload.",
+      "commands": [
+        "npm test -- plugins/gaming/tests/gaming.test.mjs"
+      ],
+      "budget_seconds": 120,
+      "budget_approval": null,
+      "last_run": {
+        "duration_seconds": 0.436,
+        "finished_at": "2026-12-16T22:08:50Z",
+        "result": "passed"
+      }
+    }
+  }
+}
